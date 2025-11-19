@@ -4,6 +4,7 @@ import "../index.css";
 
 import logo from "../logo.svg";
 import reactLogo from "../react.svg";
+import { CoinTrackerChart } from "@/CoinTrackerChart";
 
 export function HomePage() {
   return (
@@ -32,7 +33,7 @@ export function HomePage() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <APITester />
+          <CoinTrackerChart />
         </CardContent>
       </Card>
     </div>
